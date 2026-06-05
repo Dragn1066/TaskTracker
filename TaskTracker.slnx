@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="css/styles.css" />
+    <File Path="index.html" />
+    <File Path="js/app.js" />
+    <File Path="readme.md" />
+  </Folder>
+</Solution>

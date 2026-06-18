@@ -6,7 +6,7 @@
 </head>
 <body>
 
-    <h1>Task Tracker</h1>
+    <h1 id="title">Task Tracker</h1>
 
     <div id="app">
         <input id="taskInput" placeholder="Enter task">
@@ -14,8 +14,22 @@
             Add Task
         </button>
 
+        <div id="taskCount"></div>
+
         <ul id="taskList"></ul>
     </div>
+
+    <button id="showAll">
+        All
+    </button>
+
+    <button id="showCompleted">
+        Completed
+    </button>
+
+    <button id="showActive">
+        Active
+    </button>
 
     <script src="js/app.js"></script>
 
